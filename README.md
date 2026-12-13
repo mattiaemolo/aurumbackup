@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/social.png" alt="AurumBackup — Discord Backup and Restore banner" width="100%">
-</p>
-
 # AurumBackup — Discord Backup and Restore
 
 Discord server backups with a restore planner, rollback and a web dashboard.
@@ -30,10 +26,6 @@ The code is my own reimplementation. The feature list was inspired by an existin
 
 - Languages: JavaScript, EJS
 - Tools: discord.js 14, Express, EJS, node:test, adm-zip
-
-## Previews
-
-![AurumBackup preview](previews/cover.webp)
 
 ## Notes
 
